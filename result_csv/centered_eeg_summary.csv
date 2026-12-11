@@ -1,0 +1,4 @@
+Version,Rank,MaximumMeanResidual
+Original filtered,8,3.8051049456874e-16
+Without IC1,7,1.83974123240647e-16
+Without IC1 and IC3,6,1.30333323907253e-16
